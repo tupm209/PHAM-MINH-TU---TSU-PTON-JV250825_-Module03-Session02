@@ -130,24 +130,3 @@ public class bai_8 {
     sc.close();
     }
 }
-
-
-//if(firstNum == 1 || secondNum == 1 || thirdNum == 1){
-//                System.out.print("một");
-//            } else if (firstNum == 2 || secondNum == 2 || thirdNum == 2){
-//                System.out.print("hai");
-//            } else if (firstNum == 3 || secondNum == 3 || thirdNum == 3){
-//                System.out.print("ba");
-//            } else if (firstNum == 4 || secondNum == 4 || thirdNum == 4){
-//                System.out.print("bốn");
-//            } else if (firstNum == 5 || secondNum == 5 || thirdNum == 5){
-//                System.out.print("năm");
-//            } else if (firstNum == 6 || secondNum == 6 || thirdNum == 6){
-//                System.out.print("sáu");
-//            } else if (firstNum == 7 || secondNum == 7 || thirdNum == 7){
-//                System.out.print("bảy");
-//            } else if (firstNum == 8 || secondNum == 8 || thirdNum == 8){
-//                System.out.print("tám");
-//            } else {
-//                System.out.print("chín");
-//            }
